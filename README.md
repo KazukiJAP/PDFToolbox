@@ -1,6 +1,6 @@
 # PDF Toolkit
 
-Application de bureau pour la manipulation de fichiers PDF, style iLovePDF.
+Application de bureau pour la manipulation de fichiers PDF.
 Compatible Windows et macOS.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
